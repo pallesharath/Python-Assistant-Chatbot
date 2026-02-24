@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Python Assistant</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<div class="app-container">
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <h2>🐍 Python Assistant</h2>
+        <button class="new-chat-btn" onclick="startNewChat()">+ New Chat</button>
+
+        <div class="history-title">History</div>
+        <ul id="chatHistory" class="history-list">
+            <!-- Chat history will appear here -->
+        </ul>
+    </div>
+
+    <!-- Main Chat Area -->
+    <div class="chat-container">
+
+        <div class="chat-header">
+            <h3>Python Learning Assistant</h3>
+        </div>
+
+        <div class="chat-messages" id="chatMessages">
+            <div class="bot-message">
+                Hello 👋 I am your Python Assistant.
+            </div>
+        </div>
+
+        <!-- Suggestions -->
+        <div class="suggestions" id="suggestions">
+            <span onclick="useSuggestion(this)">What is Python?</span>
+            <span onclick="useSuggestion(this)">Explain loops in Python</span>
+            <span onclick="useSuggestion(this)">What are functions?</span>
+            <span onclick="useSuggestion(this)">Explain OOP in Python</span>
+        </div>
+
+        <!-- Input Area -->
+        <div class="chat-input">
+            <input type="text" id="userInput" placeholder="Ask about Python...">
+            <button type="button" onclick="sendMessage()">Send</button>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="js/chat.js"></script>
+</body>
+</html>
